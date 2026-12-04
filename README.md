@@ -65,10 +65,10 @@ zubat
 
 **1. Count the number of Pokemon files in the `PokeDex/` folder. You'll need to combine commands to make this work!**
 <p>
-<img src="" height="100%" width="100%"/>
+<img src="https://i.imgur.com/LyYscFr.png" height="100%" width="100%"/>
 </p>
 
-Lorem ipsum
+On my first attempt, I used `cat PokeDex/ | wc -l`, which resulted in an error because cat cannot read the contents of a directory. After consulting the manual page using `man ls`, I learned that the `-1` option displays one directory entry per line. I then used `ls -1 PokeDex/ | wc -l`, using the pipe operator (`|`) to pass the standard output of `ls` to the standard input of `wc`. The `-l` option counted the resulting lines, confirming that the `PokeDex/` directory contained 718 Pokémon files.
 
 <br />
 <br />
