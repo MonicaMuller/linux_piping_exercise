@@ -4,15 +4,37 @@
 
 # Linux Exercise: Piping
 
-In this exercise, I...
+In this exercise, I used pipelines to combine Linux commands, count directory entries, sort and transform text, extract specific lines from files, and redirect processed output into new files.
 
 Credit to Colt Steele’s Udemy course, **The Linux Command Line Bootcamp: Beginner to Power User**, for providing both the exercise and the knowledge needed to complete it.
 <br />
 
-## Commands and Options
+## Commands, Options, and Operators
 
-- `` — 
-  - `` — 
+### Commands & Options
+
+- `ls` — Lists directory contents.
+  - `-1` — Displays one directory entry per line.
+- `wc` — Counts lines, words, and bytes.
+  - `-l` — Displays the line count.
+- `sort` — Sorts lines of text.
+  - `-n` — Sorts numerically rather than lexicographically.
+- `tr` — Translates or deletes characters from standard input.
+  - `A-Z a-z` — Converts uppercase letters to lowercase.
+  - `-d` — Deletes characters in the specified set.
+  - `0-9` — Specifies the range of numerical digits from 0 to 9.
+- `head` — Displays the first 10 lines by default.
+  - `-<number>` — Specifies the number of lines to display from the beginning of the input.
+- `tail` — Displays the last 10 lines by default.
+  - `-<number>` — Specifies the number of lines to display from the end of the input.
+- `cat` — Displays or combines the contents of files.
+- `less` — Allows for interactive viewing and navigation of file contents.
+- `man` — Displays the manual page for a command.
+
+### Shell Operators
+
+- `|` — Passes the standard output (stdout) of one command to the standard input (stdin) of the next command, forming a pipeline.
+- `>` — Redirects standard output (stdout) to a file, creating the file if it does not exist or overwriting its existing contents.
 
 ## The Exercise
 
@@ -109,4 +131,4 @@ I used `ls` to confirm that the new file was created in the `PokemonExercise` di
 <br />
 <br />
 
-✨ Lorem ipsum
+✨ I really enjoyed this exercise! It was challenging but manageable, and it touched on something I highly value: efficiency. Finding more efficient ways to accomplish tasks is one of the reasons I'm interested in learning automation as part of my career. If I can accomplish something using a single pipeline rather than running several commands individually, I'm all for it. I'm looking forward to discovering even more ways to work efficiently in the Linux terminal.
