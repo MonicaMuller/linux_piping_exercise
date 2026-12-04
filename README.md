@@ -87,10 +87,12 @@ I then used `ls` to confirm that the new file was created in the `PokemonExercis
 
 **3. Now that we have this file that includes all the Pokemon in numerical order, let's print out the three pigeon-related Pokemon: pidgey, pidgeotto, and pidgeot. Using the command line, print out lines 16-18.**
 <p>
-<img src="" height="100%" width="100%"/>
+<img src="https://i.imgur.com/xm5VCP9.png" height="100%" width="100%"/>
 </p>
 
-Lorem ipsum
+On my first attempt, I used `head -18 all-pokemon.txt | tail -3 all-pokemon.txt`, which unexpectedly displayed the last three lines of the entire file rather than lines 16–18. To troubleshoot this, I first used `less all-pokemon.txt` to confirm that the entries were sorted numerically. I then executed `head -18 all-pokemon.txt` separately and verified that it returned the expected output, narrowing down the issue to the second command in the pipeline.
+
+I realized that by specifying the filename again in the `tail` command, I was instructing it to read directly from the file rather than from the standard output of `head`. I corrected this by using `head -18 all-pokemon.txt | tail -3`, allowing `tail` to receive its input through the pipe. This successfully displayed lines 16–18, matching the expected output provided in the exercise.
 
 <br />
 <br />
