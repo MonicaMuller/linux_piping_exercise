@@ -99,10 +99,12 @@ I realized that by specifying the filename again in the `tail` command, I was in
 
 **4. Next, let's isolate the original 151 Pokémon. Using a single pipeline, 1) output the first 151 lines of the `all-pokemon.txt` file, 2) remove all digits 0-9 from the lines (using `tr`), 3) sort the now number-less lines alphabetically, and 4) store the new result in a file called `original-151.txt` in `PokemonExercise`.**
 <p>
-<img src="" height="100%" width="100%"/>
+<img src="https://i.imgur.com/6eKyJWu.png" height="100%" width="100%"/>
 </p>
 
-Lorem ipsum
+I used `head -151 all-pokemon.txt | tr -d 0-9 | sort > original-151.txt` to complete all four requirements using a single pipeline. The `head -151` command retrieved the first 151 lines of the file, `tr -d 0-9` removed all numerical digits, and `sort` arranged the remaining Pokémon names alphabetically. I then used the `>` redirection operator to send the final output to a new file called `original-151.txt`.
+
+I used `ls` to confirm that the new file was created in the `PokemonExercise` directory, followed by `head -3 original-151.txt` and `tail -3 original-151.txt` to verify that the first and last three entries matched the expected output provided in the exercise.
 
 <br />
 <br />
