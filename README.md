@@ -75,10 +75,12 @@ On my first attempt, I used `cat PokeDex/ | wc -l`, which resulted in an error b
 
 **2. Next, create a new single file called `all-pokemon.txt` in the `PokemonExercise` folder (NOT the `PokeDex` folder)that contains the LOWERCASED name of every single Pokemon file in the directory, sorted in numerical order!**
 <p>
-<img src="" height="100%" width="100%"/>
+<img src="https://i.imgur.com/vFqsU5f.png" height="100%" width="100%"/>
 </p>
 
-Lorem ipsum
+I used `ls -1 PokeDex/ | sort -n | tr A-Z a-z > all-pokemon.txt` to accomplish this task in a single line. The `ls -1` command listed the filenames one per line, `sort -n` sorted them numerically, and `tr A-Z a-z` converted all uppercase letters to lowercase. I used pipes (`|`) to pass the output of each command to the next, then used the `>` redirection operator to send the final output to a new file called `all-pokemon.txt`.
+
+I then used `ls` to confirm that the new file was created in the `PokemonExercise` directory, followed by `head -12 all-pokemon.txt` to verify that the first 12 entries matched the expected output provided in the exercise.
 
 <br />
 <br />
